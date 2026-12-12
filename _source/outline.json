@@ -1,0 +1,1019 @@
+[
+ {
+  "slug": "uvod",
+  "kind": "chapter",
+  "parent": null,
+  "position": 0,
+  "title": "Úvod",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "o-projektu",
+  "kind": "chapter",
+  "parent": null,
+  "position": 1,
+  "title": "O projektu",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_045",
+  "kind": "chapter",
+  "parent": null,
+  "position": 2,
+  "title": "Úvodní slovo",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_043",
+  "kind": "chapter",
+  "parent": null,
+  "position": 3,
+  "title": "Z gruntovních knih Navarrovských - regista",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_001",
+  "kind": "section",
+  "parent": null,
+  "position": 4,
+  "title": "Základní informace o obci",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_002",
+  "kind": "chapter",
+  "parent": "chapter_001",
+  "position": 0,
+  "title": "Obec Stará Ves",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_003",
+  "kind": "chapter",
+  "parent": "chapter_001",
+  "position": 1,
+  "title": "Památnosti a významná místa",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_038",
+  "kind": "section",
+  "parent": null,
+  "position": 5,
+  "title": "Okolní obce a regiony",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_039",
+  "kind": "chapter",
+  "parent": "chapter_038",
+  "position": 0,
+  "title": "Z dějin městečka Vysokého",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_040",
+  "kind": "chapter",
+  "parent": "chapter_038",
+  "position": 1,
+  "title": "Patricijská jména z okolí",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_006",
+  "kind": "chapter",
+  "parent": "chapter_038",
+  "position": 2,
+  "title": "Historie Hradu Navarova",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_004",
+  "kind": "section",
+  "parent": null,
+  "position": 6,
+  "title": "Rané dějiny (do 1700)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-1-predmluva",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 0,
+  "title": "Předmluva z roku 1942 a 1948",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-1-doba-nejstarsi",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 1,
+  "title": "Doba nejstarší",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-1-1511-1628",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 2,
+  "title": "První zprávy z gruntovních knih od 1511 do 1620",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_007",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 3,
+  "title": "Doba od 1620 do 1628",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_008",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 4,
+  "title": "Doba od 1634 do 1648",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_005",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 5,
+  "title": "Vrchnost do roku 1620",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_009",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 6,
+  "title": "Protireformace od roku 1648",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-1-1620-1654",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 7,
+  "title": "Od Bílé hory po berní rolu 1654",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-1-1654-1700",
+  "kind": "chapter",
+  "parent": "chapter_004",
+  "position": 8,
+  "title": "Katolíci, rody a statky do roku 1700",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_010",
+  "kind": "section",
+  "parent": null,
+  "position": 7,
+  "title": "18. a 19. století",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_011",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 0,
+  "title": "Od roku 1700",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_012",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 1,
+  "title": "Od roku 1800",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_013",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 2,
+  "title": "Sedláci ve Staré Vsi roku 1842",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-5-1862-1867",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 3,
+  "title": "Doba od 1862 do 1867",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi V. Od roku 1862 do roku 1880 (1944); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-5-1868-1872",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 4,
+  "title": "Doba od 1868 do 1872",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi V. Od roku 1862 do roku 1880 (1944); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-5-1873-1880",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 5,
+  "title": "Doba od 1873 do 1880",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi V. Od roku 1862 do roku 1880 (1944); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_015",
+  "kind": "chapter",
+  "parent": "chapter_010",
+  "position": 6,
+  "title": "Některá památnější úmrtí od roku 1881",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pred-prvni-valkou",
+  "kind": "section",
+  "parent": null,
+  "position": 8,
+  "title": "Před první válkou (1892–1914)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-7-1892-1896",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 0,
+  "title": "Doba od 1892 do 1896",
+  "source_note": "Pramen: František Housa, doplnil a opravil Jaroslav Večerník, Paměti obce Staré Vsi VII. Od roku 1892 do roku 1908 (1945); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-7-1897-1901",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 1,
+  "title": "Doba od 1897 do 1901",
+  "source_note": "Pramen: František Housa, doplnil a opravil Jaroslav Večerník, Paměti obce Staré Vsi VII. Od roku 1892 do roku 1908 (1945); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-7-1902-1905",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 2,
+  "title": "Doba od 1902 do 1905",
+  "source_note": "Pramen: František Housa, doplnil a opravil Jaroslav Večerník, Paměti obce Staré Vsi VII. Od roku 1892 do roku 1908 (1945); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-7-1906-1908",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 3,
+  "title": "Doba od 1906 do 1908",
+  "source_note": "Pramen: František Housa, doplnil a opravil Jaroslav Večerník, Paměti obce Staré Vsi VII. Od roku 1892 do roku 1908 (1945); strojopis Vladimír Koldovský 1947; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-8-1909-1911",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 4,
+  "title": "Doba od 1909 do 1911",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi, léta 1909–1914 (pravděpodobně svazek VIII.); digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "pameti-8-1912-1914",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 5,
+  "title": "Doba od 1912 do 1914",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi, léta 1909–1914 (pravděpodobně svazek VIII.); digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_014",
+  "kind": "chapter",
+  "parent": "pred-prvni-valkou",
+  "position": 6,
+  "title": "Vypukla válka",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_016",
+  "kind": "section",
+  "parent": null,
+  "position": 9,
+  "title": "První světová válka",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_017",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 0,
+  "title": "Válka světová",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_018",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 1,
+  "title": "Průběh války (1915–1918)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_019",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 2,
+  "title": "Oběti války ze Staré Vsi r. 1914 – 1918",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_020",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 3,
+  "title": "Legionáři, starostové a rychtáři Staré Vsi",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-pisne",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 4,
+  "title": "Písně, verše z války a jiné",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, Různé dodatky k válce (dopsáno 1968); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "tri-umelci",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 5,
+  "title": "Tři umělci báseň",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi, léta 1909–1914 (pravděpodobně svazek VIII.), kuplet na konci svazku; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-armada-roztoky",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 6,
+  "title": "Rakouská armáda a požáry Roztok",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, Různé dodatky k válce (dopsáno 1968); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "proroctvi-sibyly",
+  "kind": "chapter",
+  "parent": "chapter_016",
+  "position": 7,
+  "title": "Proroctví Sibyly, královny ze Sáby",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, Různé dodatky k válce (dopsáno 1968); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026. Jde o pozdější text, který autor zařadil mezi dodatky k válce.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-doma",
+  "kind": "section",
+  "parent": null,
+  "position": 10,
+  "title": "První světová válka: doma ve Staré Vsi",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "doma-pred-valkou",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 0,
+  "title": "Před válkou, mobilizace, otcovy vzpomínky (do července 1914)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit I. (kolem 1967), z pamětí otce Čeňka Večerníka, vlastních a ze zápisků Františka Housy; opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "doma-1914",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 1,
+  "title": "Svět a Stará Ves v prvních měsících války (srpen–prosinec 1914)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit I. (kolem 1967), z pamětí otce Čeňka Večerníka, vlastních a ze zápisků Františka Housy; opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1915-1",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 2,
+  "title": "Rok 1915 – leden až červen",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1915–1916 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1915-2",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 3,
+  "title": "Rok 1915 – červenec až prosinec",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1915–1916 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1916-1",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 4,
+  "title": "Rok 1916 – leden až červenec",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1915–1916 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1916-2",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 5,
+  "title": "Rok 1916 – srpen až prosinec",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1915–1916 a Válka 1914–1918 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1917",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 6,
+  "title": "Rok 1917",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1914–1918, roky 1916–1918 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-1918",
+  "kind": "chapter",
+  "parent": "valka-doma",
+  "position": 7,
+  "title": "Rok 1918 a konec války",
+  "source_note": "Pramen: František Housa a Jaroslav Večerník, Před 50 lety. Válka 1914–1918, roky 1916–1918 (1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "korespondence-z-doby-prvni-svetove-valky",
+  "kind": "section",
+  "parent": null,
+  "position": 11,
+  "title": "Korespondence z první světové války p. Novák",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-dopisy-novak",
+  "kind": "chapter",
+  "parent": "korespondence-z-doby-prvni-svetove-valky",
+  "position": 0,
+  "title": "Dopisy Otakara Nováka (1915–1918)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, Různé dodatky k válce (dopsáno 1968); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "valka-fronta",
+  "kind": "section",
+  "parent": null,
+  "position": 12,
+  "title": "Korespondence z první světová války p. Večerník",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1914-jicin-krasnik",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 0,
+  "title": "Jičín, Krakov a ruské bojiště (červenec–listopad 1914)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit I. (kolem 1967), z pamětí otce Čeňka Večerníka, vlastních a ze zápisků Františka Housy; opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1914-zima",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 1,
+  "title": "Zima v Jičíně (listopad–prosinec 1914)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit II. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-leden",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 2,
+  "title": "Do ruského Polska (leden 1915)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit II. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-nida",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 3,
+  "title": "Život v zákopech, polské vesnice, vši, švábi (únor–duben 1915)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit II. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-jaro",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 4,
+  "title": "Jaro na frontě, hromadné dezerce, sebepoškozování (duben–květen 1915)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit III. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-postup",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 5,
+  "title": "Postup za Rusy, židovské vesnice (květen–červen 1915)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit III. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-volyn",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 6,
+  "title": "Přemyšl, Lvov, Moskva a Volyň (červenec–září 1915)",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit III. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1915-podzim",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 7,
+  "title": "Podzim, sabotáže a Vánoce 1915 na Volyni",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit IV. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1916-zima",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 8,
+  "title": "Zima 1916 a cesta na italskou frontu",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit IV. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1916-jaro",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 9,
+  "title": "Jaro 1916 na Krasu, u moře, v Dolomitech a dovolená",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit IV. (kolem 1967); opis Fr. Jandová 1969; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1916-leto",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 10,
+  "title": "Léto 1916: italské Doberdo a chorvatský Záhřeb",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit V. Z dopisů a vzpomínek mého otce (dopsal Čeněk Večerník 1923, Jaroslav Večerník 1968); opis Fr. Jandová 1970; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-rodove-pameti",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 11,
+  "title": "Léto 1916 zápal plic a léčení v Turnově, Vysokém a rodové paměti",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit V. Z dopisů a vzpomínek mého otce (dopsal Čeněk Večerník 1923, Jaroslav Večerník 1968); opis Fr. Jandová 1970; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-zazemi",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 12,
+  "title": "Roky 1916–1917 rodové paměti a Uhry",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit V. Z dopisů a vzpomínek mého otce (dopsal Čeněk Večerník 1923, Jaroslav Večerník 1968); opis Fr. Jandová 1970; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "fronta-1918",
+  "kind": "chapter",
+  "parent": "valka-fronta",
+  "position": 13,
+  "title": "Rok 1918 a konec války",
+  "source_note": "Pramen: Jaroslav Večerník, Před 50 lety. Válka 1914–1918, sešit V. Z dopisů a vzpomínek mého otce (dopsal Čeněk Večerník 1923, Jaroslav Večerník 1968); opis Fr. Jandová 1970; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_021",
+  "kind": "section",
+  "parent": null,
+  "position": 13,
+  "title": "Meziválečné období",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_022",
+  "kind": "chapter",
+  "parent": "chapter_021",
+  "position": 0,
+  "title": "Vznik Československé republiky 1918 - 1922",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_023",
+  "kind": "chapter",
+  "parent": "chapter_021",
+  "position": 1,
+  "title": "Roky 1923 - 1924",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1925-1927",
+  "kind": "chapter",
+  "parent": "chapter_021",
+  "position": 2,
+  "title": "Roky 1925 - 1927",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_024",
+  "kind": "chapter",
+  "parent": "chapter_021",
+  "position": 3,
+  "title": "Roky 1928 - 1930",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1931-1934",
+  "kind": "chapter",
+  "parent": "chapter_021",
+  "position": 4,
+  "title": "Roky 1931 - 1934",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_026",
+  "kind": "chapter",
+  "parent": null,
+  "position": 14,
+  "title": "Předválečné roky (1935 - 1938)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_025",
+  "kind": "section",
+  "parent": null,
+  "position": 15,
+  "title": "Druhá světová válka (1939 - 1945)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "druha-svetova-valka-1939-1940",
+  "kind": "chapter",
+  "parent": "chapter_025",
+  "position": 0,
+  "title": "Roky 1939 - 1940",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "druha-svetova-valka-1941-1943",
+  "kind": "chapter",
+  "parent": "chapter_025",
+  "position": 1,
+  "title": "Roky 1941 - 1943",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "druha-svetova-valka-1944",
+  "kind": "chapter",
+  "parent": "chapter_025",
+  "position": 2,
+  "title": "Rok 1944",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "druha-svetova-valka-1945-leden-az-kveten",
+  "kind": "chapter",
+  "parent": "chapter_025",
+  "position": 3,
+  "title": "Rok 1945 leden až květen",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "druha-svetova-valka-1945-cerven-az-prosinec",
+  "kind": "chapter",
+  "parent": "chapter_025",
+  "position": 4,
+  "title": "Rok 1945 červen až prosinec",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_028",
+  "kind": "section",
+  "parent": null,
+  "position": 16,
+  "title": "Poválečné roky (1946–1953)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "povalecne-roky-1946-1947",
+  "kind": "chapter",
+  "parent": "chapter_028",
+  "position": 0,
+  "title": "Roky 1946 - 1947",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "povalecne-roky-1948-1950",
+  "kind": "chapter",
+  "parent": "chapter_028",
+  "position": 1,
+  "title": "Roky 1948 - 1949",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "povalecne-roky-1951-1952",
+  "kind": "chapter",
+  "parent": "chapter_028",
+  "position": 2,
+  "title": "Roky 1950 - 1951",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "povalecny-rok-1953",
+  "kind": "chapter",
+  "parent": "chapter_028",
+  "position": 3,
+  "title": "Roky 1952 - 1953",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_029",
+  "kind": "section",
+  "parent": null,
+  "position": 17,
+  "title": "Novější dějiny (1979 - 1991)",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1979-1980",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 0,
+  "title": "Roky 1979 - 1980",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1981-1982",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 1,
+  "title": "Roky 1981 - 1982",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "dodatky-k-roku-1981",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 2,
+  "title": "Dodatky k roku 1981 a další rody staroveské",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1983-1984",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 3,
+  "title": "Roky 1983 - 1984",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1985-1986",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 4,
+  "title": "Roky 1985 - 1986",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "roky-1987-1988",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 5,
+  "title": "Roky 1987 - 1988",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "rok-1989",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 6,
+  "title": "Rok 1989 a listopadové události",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_031",
+  "kind": "chapter",
+  "parent": "chapter_029",
+  "position": 7,
+  "title": "Roky 1990 - 1991",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_032",
+  "kind": "chapter",
+  "parent": null,
+  "position": 18,
+  "title": "Dějiny staroveské školy",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "dejiny-staroveskeho-divadla",
+  "kind": "chapter",
+  "parent": null,
+  "position": 19,
+  "title": "Dějiny staroveského divadla",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "tomasuv-kriz",
+  "kind": "chapter",
+  "parent": null,
+  "position": 20,
+  "title": "Tomášův kříž",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi, léta 1909–1914 (pravděpodobně svazek VIII.); digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_033",
+  "kind": "section",
+  "parent": null,
+  "position": 21,
+  "title": "Historie domů a jejich obyvatel",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_034",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 0,
+  "title": "Domy č. 1–20",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_035",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 1,
+  "title": "Domy č. 21–40",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_036",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 2,
+  "title": "Domy č. 41–57",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "domy-1942",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 3,
+  "title": "Domy a jejich majitelé roku 1942",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi I. Doba nejstarší až po rok 1700 (sepsáno 1942, přepracováno 1948); strojopis Vladimír Koldovský 1948; digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "deleni-staroveskych-domu-na-statky-grunty-chalupy-a-baraky",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 4,
+  "title": "Dělení staroveských domů na statky, grunty, chalupy a baráky",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "vypis-osob",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 5,
+  "title": "Výpis osob rodu Poloprutských, Novákových a jiné rody",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "chapter_037",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 6,
+  "title": "Rody a genealogie",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "obydlenost-staroveskych-domu-ve-trech-scitanich-lidu",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 7,
+  "title": "Obydlenost staroveských domů ve třech sčítáních lidu",
+  "source_note": "",
+  "deleted_at": null
+ },
+ {
+  "slug": "pruvodce-2",
+  "kind": "chapter",
+  "parent": "chapter_033",
+  "position": 8,
+  "title": "Průvodce po Staré Vsi II.",
+  "source_note": "Pramen: Jaroslav Večerník, Paměti obce Staré Vsi, léta 1909–1914 (pravděpodobně svazek VIII.); digitalizace L. Böhmová 2026.",
+  "deleted_at": null
+ },
+ {
+  "slug": "ukoly-a-poznamky",
+  "kind": "internal",
+  "parent": null,
+  "position": 22,
+  "title": "Úkoly a poznámky",
+  "source_note": "",
+  "deleted_at": null
+ }
+]

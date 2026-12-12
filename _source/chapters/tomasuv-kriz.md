@@ -1,0 +1,7 @@
+Ze zápisků [Víta Martince](/osoba/vit-martinec) č. [46](/dum/46)
+
+Až někdo půjdete po semilské silnici od Mýta k Vysokému, zajděte si nad Knopovou strání první lesní cestou vlevo a asi po 50 krocích pohleďte vlevo do smrčí, kde při bližším pozorování shlédnete nízký, železný kříž s plechovou stříškou a štítkem: “Spi sladce!” Omšelý, počasím zvětralý a zrezivělý kříž připomíná, že pod ním je pochováno mladé, chlapsky kdysi bijící nešťastné srdce mládence, který z nešťastné lásky se u Sedláčků v Roprachticích při muzice [zastřelil](/tema/strelba) mezi kamarády za stolem. Ještě naposledy si zazpíval: Horo, horo, vysoká jsi, sklonil hlavu pod stůl, nalil si do hlavně pistole piva a [střelil](/tema/strelba) se do úst. Byl také okamžitě [mrtev](/tema/smrt) a bylo po muzice.
+
+Jako [sebevraha](/tema/zabiti) jej pochovali za hranice obce Roprachtic a Helkovic. Nešťastná milenka jeho se již nevdala a byla u svého bratra hejtmana Kudra do [smrti](/tema/smrt) za hospodyni. Snad jen pro nějaké malé nedorozumění a skončilo to pro ně tragicky. Věnovala mu onen kříž a vzdor stáří, omšenosti a rzi, emailový nápis mluví k němu do věčnosti, dosud neporušeně čitelný a mluví i k vám za dlouhá pojednání, co v tom nápise opuštěnosti a smutném prostředí je skryto citu, něhy a zklamané lásky. Jen vítr od hor nebo od západu vám zašeptá že tam nešťastný Tomáš.
+
+/ Tento článek jedná o Tomášovi Vodseďálkovi č. [75](/dum/75), o němž se jedná v díle IV. při r. [1854](/rok/1854). /

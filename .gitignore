@@ -1,25 +1,6 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Dočasná složka příkazu `flask build-web` (po dokončení se smaže sama)
+.build-web-*/
 
-# Virtual environments
-.venv
-
-# MkDocs build output
-docs-site/*
-!docs-site/docs/
-docs-site/docs/*
-!docs-site/docs/search/
-output/
-
-data/_*
-
-_*.py
-
-.env
+# Lokální nastavení
+.claude/settings.local.json
 CLAUDE.md
-data/kronika_old.md

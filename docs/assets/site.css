@@ -1,0 +1,374 @@
+/* Web Obecní kroniky Stará Ves. Vzhled podle dřívějšího webu (Material for MkDocs, barva indigo). */
+
+/* Písmo Roboto (@fontsource/roboto 5.3.1, licence SIL OFL 1.1 v fonts/OFL.txt): latin + latin-ext pro češtinu. */
+@font-face { font-family: Roboto; font-style: normal; font-weight: 300; font-display: swap; src: url(fonts/roboto-latin-ext-300-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 300; font-display: swap; src: url(fonts/roboto-latin-300-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/roboto-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/roboto-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: Roboto; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/roboto-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Roboto; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/roboto-latin-400-italic.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/roboto-latin-ext-700-normal.woff2) format("woff2"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Roboto; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/roboto-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root {
+  --primary: #4051b5;
+  --accent: #526cfe;
+  --text: rgba(0, 0, 0, .87);
+  --muted: rgba(0, 0, 0, .54);
+  --light: rgba(0, 0, 0, .32);
+  --lightest: rgba(0, 0, 0, .07);
+  --note: #448aff;
+  --header: 48px;
+  --sidebar: 242px;
+  --font: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-padding-top: calc(var(--header) + 12px); -webkit-text-size-adjust: none; text-size-adjust: none; }
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover, a:focus { color: var(--accent); }
+
+.icon { width: 24px; height: 24px; fill: currentColor; flex-shrink: 0; }
+
+/* --- záhlaví --- */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--header);
+  color: #fff;
+  background: var(--primary);
+  box-shadow: 0 0 4px rgba(0, 0, 0, .1), 0 4px 8px rgba(0, 0, 0, .2);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 1220px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 4px;
+}
+
+.header a, .header a:hover { color: #fff; }
+.header-logo { display: flex; padding: 8px; margin: 0 4px; }
+.header-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 18px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.header-button { display: none; padding: 8px; margin: 0 4px; cursor: pointer; }
+
+.search-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 234px;
+  height: 36px;
+  margin-right: 8px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, .26);
+  transition: background .25s;
+}
+.search-form:hover, .search-form:focus-within { background: rgba(255, 255, 255, .12); }
+.search-form .icon { position: absolute; left: 10px; pointer-events: none; }
+.search-form input {
+  width: 100%;
+  height: 100%;
+  padding: 0 8px 0 44px;
+  border: 0;
+  outline: none;
+  color: #fff;
+  font: inherit;
+  background: transparent;
+}
+.search-form input::placeholder { color: rgba(255, 255, 255, .7); }
+.search-form input::-webkit-search-cancel-button { filter: invert(1); }
+
+.menu-toggle { display: none; }
+
+/* --- rozvržení a menu --- */
+
+.layout {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 30px 4px 0;
+}
+
+.sidebar {
+  position: sticky;
+  top: calc(var(--header) + 30px);
+  align-self: flex-start;
+  flex-shrink: 0;
+  width: var(--sidebar);
+  max-height: calc(100vh - var(--header) - 30px);
+  overflow-y: auto;
+  padding: 0 4px 24px;
+  font-size: 14px;
+  line-height: 1.3;
+  scrollbar-width: thin;
+  scrollbar-color: var(--lightest) transparent;
+}
+.sidebar:hover { scrollbar-color: var(--light) transparent; }
+
+.sidebar-title {
+  display: block;
+  margin: 24px 0 4px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.sidebar-title:hover { color: var(--muted); }
+
+.sidebar ul { margin: 0; padding: 0; list-style: none; }
+.sidebar ul ul { padding-left: 12px; }
+.sidebar a, .sidebar summary {
+  display: block;
+  margin-top: .625em;
+  padding: 0 4px 0 12px;
+  color: var(--text);
+  overflow-wrap: break-word;
+}
+.sidebar .sidebar-title { padding: 0; }
+.sidebar a:hover, .sidebar summary:hover { color: var(--accent); }
+.sidebar a.active { color: var(--primary); }
+
+.sidebar summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+.sidebar summary::-webkit-details-marker { display: none; }
+.sidebar summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  margin: 5px 6px 0 0;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  opacity: .6;
+  transform: rotate(-45deg);
+  transition: transform .25s;
+}
+.sidebar details[open] > summary::after { transform: rotate(45deg); }
+.sidebar .nav-group:has(.active) > details > summary { color: var(--text); }
+
+.overlay { display: none; }
+
+.content {
+  flex: 1;
+  min-width: 0;
+  max-width: 736px;
+  margin: 0 24px 24px;
+  padding-top: 12px;
+}
+
+/* --- text kapitol --- */
+
+.typeset { font-size: 16px; line-height: 1.6; overflow-wrap: break-word; }
+.typeset h1 {
+  margin: 0 0 1.25em;
+  font-size: 2em;
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  color: var(--muted);
+}
+.typeset h2 { margin: 1.6em 0 .64em; font-size: 1.5625em; font-weight: 300; line-height: 1.4; letter-spacing: -.01em; }
+.typeset h3 { margin: 1.6em 0 .8em; font-size: 1.25em; font-weight: 400; line-height: 1.5; letter-spacing: -.01em; }
+.typeset h4, .typeset h5, .typeset h6 { margin: 1em 0; font-size: 1em; font-weight: 700; letter-spacing: -.01em; }
+.typeset p, .typeset ul, .typeset ol, .typeset blockquote, .typeset table { margin: 1em 0; }
+.typeset ul, .typeset ol { margin-left: .625em; padding: 0; }
+.typeset li { margin-left: 1.25em; margin-bottom: .5em; }
+.typeset li p, .typeset li ul, .typeset li ol { margin: .5em 0; }
+.typeset blockquote { margin-left: 0; margin-right: 0; padding-left: .75em; border-left: 4px solid var(--light); color: var(--muted); }
+.typeset hr { margin: 1.5em 0; border: 0; border-bottom: 1px solid var(--lightest); }
+.typeset img { max-width: 100%; height: auto; }
+.typeset table { border-collapse: collapse; font-size: .8em; }
+.typeset th, .typeset td { padding: .6em 1em; border-top: 1px solid var(--lightest); text-align: left; vertical-align: top; }
+
+.headerlink { margin-left: .5em; color: var(--light); opacity: 0; transition: opacity .25s, color .25s; }
+.typeset :is(h1, h2, h3, h4, h5, h6):hover .headerlink, .headerlink:focus { opacity: 1; }
+.headerlink:hover { color: var(--accent); }
+
+/* Ediční poznámka */
+.admonition {
+  margin: 1.5625em 0;
+  padding: 0 12px;
+  overflow: hidden;
+  border: 1px solid var(--note);
+  border-radius: 4px;
+  font-size: .8em;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .05), 0 0 1px rgba(0, 0, 0, .1);
+}
+.admonition p { margin: 1em 0; }
+.typeset .admonition-title {
+  position: relative;
+  margin: 0 -12px;
+  padding: 8px 12px 8px 40px;
+  font-weight: 700;
+  background: rgba(68, 138, 255, .1);
+}
+.admonition-title::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 12px;
+  width: 20px;
+  height: 20px;
+  background: var(--note);
+  -webkit-mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2m3.1 5.07c.14 0 .28.05.4.16l1.27 1.27c.23.22.23.57 0 .78l-1 1-2.05-2.05 1-1c.1-.11.24-.16.38-.16m-1.97 1.74 2.06 2.06-6.06 6.06H7.07v-2.06z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C6.47 2 2 6.47 2 12s4.47 10 10 10 10-4.47 10-10S17.53 2 12 2m3.1 5.07c.14 0 .28.05.4.16l1.27 1.27c.23.22.23.57 0 .78l-1 1-2.05-2.05 1-1c.1-.11.24-.16.38-.16m-1.97 1.74 2.06 2.06-6.06 6.06H7.07v-2.06z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Rejstříky: heslo a pod ním kapitoly */
+.register h2 { margin: 1.2em 0 .3em; font-size: 1.1em; font-weight: 700; letter-spacing: 0; }
+.register h2 + p { margin: 0 0 .3em; color: var(--muted); }
+.register ul { margin-top: .3em; }
+.register li { margin-bottom: .2em; }
+
+/* Výskyt, na který vede odkaz z rejstříku */
+.typeset a:target { background: rgba(255, 213, 79, .5); border-radius: 2px; }
+
+/* Úvodní stránka */
+.home-links { margin-top: 2em; padding-top: .5em; border-top: 1px solid var(--lightest); }
+.home-links h2 { margin-top: .8em; }
+
+/* Předchozí / další */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 3em 0 0;
+  padding-top: 1em;
+  border-top: 1px solid var(--lightest);
+}
+.pager a { display: flex; align-items: center; gap: 8px; max-width: 48%; color: var(--text); line-height: 1.3; }
+.pager a:hover { color: var(--accent); }
+.pager small { display: block; margin-bottom: 2px; font-size: 12px; color: var(--muted); }
+.pager-next { margin-left: auto; text-align: right; }
+
+/* Hledání (Pagefind) */
+#search {
+  --pagefind-ui-primary: var(--primary);
+  --pagefind-ui-text: rgba(0, 0, 0, .87);
+  --pagefind-ui-font: var(--font);
+  --pagefind-ui-border-radius: 2px;
+  --pagefind-ui-scale: .9;
+}
+#search mark { background: rgba(255, 213, 79, .6); color: inherit; }
+
+/* --- zápatí --- */
+
+.footer { color: rgba(255, 255, 255, .7); background: rgba(0, 0, 0, .87); font-size: 13px; }
+.footer-inner { max-width: 1220px; margin: 0 auto; padding: 12px 16px; }
+
+.to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 16px 6px 10px;
+  border-radius: 32px;
+  font-size: 14px;
+  color: var(--muted);
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .1), 0 0 1px rgba(0, 0, 0, .25);
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition: opacity .25s, transform .25s;
+}
+.to-top .icon { width: 18px; height: 18px; }
+.to-top.visible { opacity: 1; transform: none; pointer-events: auto; }
+.to-top:hover { color: #fff; background: var(--primary); }
+
+/* --- mobil a tablet: menu jako vysouvací panel --- */
+
+@media (max-width: 959px) {
+  .menu-button { display: flex; }
+  .header-logo { display: none; }
+  .layout { padding-top: 12px; }
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    width: 270px;
+    max-width: 85vw;
+    height: 100%;
+    max-height: none;
+    padding: 0 8px 24px;
+    background: #fff;
+    box-shadow: 0 8px 10px 1px rgba(0, 0, 0, .14), 0 3px 14px 2px rgba(0, 0, 0, .12);
+    transform: translateX(-105%);
+    transition: transform .25s cubic-bezier(.4, 0, .2, 1);
+    font-size: 15px;
+  }
+  .sidebar .sidebar-title {
+    margin: 0 -8px 8px;
+    padding: 0 16px;
+    height: 96px;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 12px;
+    color: #fff;
+    background: var(--primary);
+  }
+  .overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 15;
+    background: rgba(0, 0, 0, .54);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s;
+    display: block;
+  }
+  .menu-toggle:checked ~ .layout .sidebar { transform: none; }
+  .menu-toggle:checked ~ .layout .overlay { opacity: 1; pointer-events: auto; }
+  .content { margin: 0 12px 24px; }
+}
+
+@media (max-width: 599px) {
+  .search-form { display: none; }
+  .search-button { display: flex; }
+  .typeset h1 { font-size: 1.6em; }
+}
+
+@media print {
+  .header, .sidebar, .footer, .to-top, .pager, .headerlink { display: none !important; }
+  .layout { padding: 0; }
+  .content { max-width: none; margin: 0; }
+}
