@@ -10,11 +10,11 @@ Zvláštnost této staré knihy jest ta že jednotlivé zápisy běží za sebou
 
 Z prvních 48 listu zachovalo se 5 takže listem 49 začíná pravidelné stránkování a končí listem 325. Zvláštní při tom jest že nikde v zápisech není pozorovati následky [bitvy](/tema/bitva) bělohorské. Z naší vsi zachovalo se zápisu 15 a sice č. 61, 82, 101, 107, 161, 173, 205, 255, 280, 297, 311, 311, 311, 325.
 
-**[Adam Lukássu](/osoba/adam-lukas) z Sytové** 
+**[Adam Lukássu](/osoba/adam-lukas) z Sytové**
 
 Letha [1608](/rok/1608) v sobotu po Božím Těle u přítomností Prokopa rychtáře staroveského koupil mlejn a živnost od Matouše č. [61](/dum/61) mlynáře ze [Staré Wsi](/tema/stara-ves) za summu 35 kop grošu. č. [61](/dum/61).
 
-**[Matiej Brauk](/osoba/matej-brouk) z Jesenýho a [Havel Kleczata](/osoba/havel-klecata) ze [Staré Wsi.](/tema/stara-ves)** 
+**[Matiej Brauk](/osoba/matej-brouk) z Jesenýho a [Havel Kleczata](/osoba/havel-klecata) ze [Staré Wsi.](/tema/stara-ves)**
 
 Letha [1610](/rok/1610) po památce vstoupení Pána Krista v sobotu stala se smlouva celá a dokonalá mezi vejš psanými osobami že jsou statky svými frejmark učinili tak že [Matěj Brouk](/osoba/matej-brouk) na statek téhož [Havla Klečaty](/osoba/havel-klecata) dosednouti a von zase na jeho a na to týž [Havel Klečata](/osoba/havel-klecata) jemu 30 kop gr. přidati a co na těch obou rolích ozimého seto jest to společně kliditi mají.
 
@@ -26,41 +26,43 @@ Téhož léta položil zavdavkem 13 kop gr. Vzal [Matěj Brouk](/osoba/matej-bro
 
 Letha [1610](/rok/1610) v sobotu po všech svatých koupil půl statku od [Matěje Brouka](/osoba/matej-brouk) z [Staré Vsi](/tema/stara-ves) za sumu 31 kop gr.
 
-**[Matiej Brauk](/osoba/matej-brouk) z [Staré Vsi](/tema/stara-ves). č. 107** 
+**[Matiej Brauk](/osoba/matej-brouk) z [Staré Vsi](/tema/stara-ves). č. 107**
 
 Letha [1611](/rok/1611) v outerý po neděli [smrtelné](/tema/smrt) koupil krunt vod [Adama Lukášova](/osoba/adam-lukas) mlynáře z [Staré Vsi](/tema/stara-ves) za sumu hotových peněz 40 kop gr. Má zaplaceno.
 
-**Freymark na statky [Tomáše Deštkova](/osoba/tomas-destku) s [Mikulášem Sedlákovím](/osoba/mikulas-sedlak) z [Staré Vsi](/tema/stara-ves) č. 161** 
+**Freymark na statky [Tomáše Deštkova](/osoba/tomas-destku) s [Mikulášem Sedlákovím](/osoba/mikulas-sedlak) z [Staré Vsi](/tema/stara-ves) č. 161**
 
 Letha [1614](/rok/1614) v sobotu po veliké noci [Tomáš Deštkú](/osoba/tomas-destku) a [Matěj Sedlák](/osoba/matej-sedlak) dobrovolně učinili freymark o statky své na ten zpúsob, aby [Matěj Sedláku](/osoba/matej-sedlak) Tomášovi na zlepšení jeho kruntu 30 kop gr. přidati povinen byl.
 
-**Urban Patoczka z Wysokýho č. 173** 
+**Urban Patoczka z Wysokýho č. 173**
 
 Leta [1615](/rok/1615) v zelený čtvrtek Urban Patočka z města Wysokého s [Janem Machkovím](/osoba/jan-machkovy) z [Staré Wsi](/tema/stara-ves) předstoupil k registum a oznámení učinil že koupil grunt se vším příslušenstvím za sumu hotových peněz 60 kop gr.
 
-**Pavel Stránskýho z Wolešnice č. 86** 
+**Pavel Stránskýho z Wolešnice č. 86**
 
 Leta [1610](/rok/1610) v pondělí po sv. Stanislavu koupil krunt svrchu psaný Pavel od [Jiry Kováře](/osoba/jira-kovar) ve [Staré Wsi](/tema/stara-ves) za sumu 51 1/2 kopy gr. Zavdati má 20 kop. Při zápise 15 kop gr. Při sv Václavu 3 kopy gr. Ve hromnících nejprve příštích zavdavku doložiti 2 kopy. Vostatek na roky po dvou kopách gr. vyplatiti do vyplnění. Přidá se mu: vovci 1, kohout 1, hak 1, sekera 1, brány 1. Žita co na vozím setého mimo jiných osob séci polovici.
 
 Jakže též mimo 1 1/2 k které [Jira Kovář](/osoba/jira-kovar) sobě obzvláště seti má spolu sets mají. Louky ňáký kus kde sobě sou vobešli též společně na tento rok kliditi mají. Též kus pole nad tou lukou na troje vobili sobě vyminil. Toho do vydržení užíti má. S slad sp v týž den položil 15 kop gr. Přijal [Jiří Kovář](/osoba/jira-kovar). Více položil 4 kopy. Letha [1612](/rok/1612) položil 5 kop. Letha [1613](/rok/1613) v soudě položil 2 kopy gr. Letha [1614](/rok/1614) položil 2 kopi. Vše přijal [Jiří Kovář](/osoba/jira-kovar).
 
-**[Jan Mlinářz](/osoba/jan-mlinar) z [Staré Wsi](/tema/stara-ves) č. 205** 
+**[Jan Mlinářz](/osoba/jan-mlinar) z [Staré Wsi](/tema/stara-ves) č. 205**
 
 Letha [1616](/rok/1616) v úterý po sv. Vítu odprodal [Jan Machaček](/osoba/jan-machacek) z Roztok kus pole v končinách staroveských [Janovi](/osoba/jan-mlinar) mlynáři staroveskému na kterých že by vokolo 5 korcu se vyseti mohlo za sumu hotových peněz 12 kop 30 gr. Stalo se u přítomností osob Housi handlíře, [Jana Vavrova](/osoba/jan-vavr) a [Jakuba Kováře](/osoba/jakub-kovar) spolusoudních.
 
-**[Jan Michala Poledníkova](/osoba/jan-michal-polednik) č. 255** 
+**[Jan Michala Poledníkova](/osoba/jan-michal-polednik) č. 255**
 
 Leta [1618](/rok/1618) v sobotu po sv Martinovi podle dobrovolné smlouvy koupil statek vod Michala votce svýho na ten způsob, abi týž [Jan Michala](/osoba/jan-michal-polednik) votce svýho s matkou svou a Matouše slepýho bratra a děti v tom statku do [smrti](/tema/smrt) v ničem jim neubližuje dochovati povinen byl za sumu 40 M kop gr.
 
-**Jirzik [Matieje Vojáka](/osoba/matej-vojak) z Staré Wsi č. 260** 
+**Jirzik [Matieje Vojáka](/osoba/matej-vojak) z Staré Wsi č. 260**
 
 Letha [1616](/rok/1616) v sobotu den památný Hromnic [Matěj Voják](/osoba/matej-vojak) jinak Poledník z [Staré Wsi](/tema/stara-ves) předstoupivše před regista oznamuje pro velikou nestatečnost a nemožnost svou že statku svého déle opatrovati nemůže a že jej Jiřiku synu svému za sumu [m] 85 kop gr. pouští.
 
-**[Jirzik Lusstinczu](/osoba/jiri-lustinec) z [Starý Wsi](/tema/stara-ves). č. 297** Leta [1620](/rok/1620) v středu den památný Simona a Judy [Matěj Luštinců](/osoba/matej-lustinec) z [Staré Wsi](/tema/stara-ves) předstoupivše k registum žádal za poznamenání že jest Jiřikovi synu svému půl živnosti své prodal a nemaje toliko toho jediného syna avšak možnost s Jiřikem vyhražuje sobě, aby mocným hospodářem s manželkou svou do [smrtí](/tema/smrt) zůstával za sumu 12 1/2 kopy gr. Na to zavdati 5 kop. Na roky dopláceti 1 kopu do vyplnění.
+**[Jirzik Lusstinczu](/osoba/jiri-lustinec) z [Starý Wsi](/tema/stara-ves). č. 297** 
+
+Leta [1620](/rok/1620) v středu den památný Simona a Judy [Matěj Luštinců](/osoba/matej-lustinec) z [Staré Wsi](/tema/stara-ves) předstoupivše k registum žádal za poznamenání že jest Jiřikovi synu svému půl živnosti své prodal a nemaje toliko toho jediného syna avšak možnost s Jiřikem vyhražuje sobě, aby mocným hospodářem s manželkou svou do [smrtí](/tema/smrt) zůstával za sumu 12 1/2 kopy gr. Na to zavdati 5 kop. Na roky dopláceti 1 kopu do vyplnění.
 
 Přidano mu jakékoliv věci hospodářské se nalézající. Těch spolu užívati mají. A kdyby Pán Bůh téhož [Matěje Luštince](/osoba/matej-lustinec) z tohoto světa pojíti ráčil a manželka po něm zůstala tedy ten [Jiřik](/osoba/jiri-lustinec) matku má [smrti](/tema/smrt) dochovati a ji v ničem neubližovati. Mezi tím kdyby týž Jiřik otci svému neb matce nějaké příkoři činil takový zápis moc bude míti proměniti a v nic obrátiti. V týž den položil zavdavku 5 kop gr. Přijal [Matěj Luštinec](/osoba/matej-lustinec). Leta [1622](/rok/1622) v soudě položil 2 kopy gr. Zůstává 3 kopy gr. Puštěno otci jeho. Vice což vydal otci svému doložil za tu polovici gruntu 2 kopy 30 gr. Ma tu polovici zaplacenou.
 
-**[Matiej Patoczka](/osoba/matej-patocka) z Wysokýho. č. 311.** 
+**[Matiej Patoczka](/osoba/matej-patocka) z Wysokýho. č. 311.**
 
 Leta [1622](/rok/1622) v pátek na den rozeslání 12ti apoštolů jakž jest ([Matěj Patočka](/osoba/matej-patocka) [1619](/rok/1619)) podle smlouvy mezi sebou učiněné ujal grunt aneb mlejn vod [Jana Oplta](/osoba/jan-oplt) tchána svého ve [Staré Wsi](/tema/stara-ves) pod Wysokým nevědě za jakou docela sumu. A na týž mlejn na díle tchánu svému peněz odvedl. Však nemaje na to zápisu jakou sumu a také o vydání peněz na tu sumu a prodej srovnati se nemohli. Nebo kupující pravil že laciněji postoupení míti vod tchána svého týž mlejn a jemu na něj více vydanýho míti o 10 kop. Prodávající pak pravil že drážejí jemu ho postoupiti a méněji také peněz od kupujícího přijeti. Skrze kteréhož nedorozumění ku právu konšelskému k rozeznání v městečku Semilech podáni byli.
 
@@ -68,7 +70,7 @@ Ale pan ouředník rozuměje tomu že by čim dále větší nedorozumění mezi
 
 Mezi tím toho mezi stranami se vymezuje, aby jak [Jan Oplt](/osoba/jan-oplt) tak [Matěj Patočka](/osoba/matej-patocka) zeť jeho tak Urban Patočka jakožto jíž srovnalí přátelé v lásce a v svorností společně zůstávali a což tu mezi ními na nedorozumění bylo toho více nevizdvihovali a sobě nevzpomínati ničim zlým nýbrž jak jsou podle toho porovnání tomu místo dali a na tom přestali a tak se zachovati hleděli. Jestliže by pak kdo co z toho z nich zdvíhal prvější nedorozumění připomínal tehdy do důchodu J M povinen bude 50 k gr jak by to na kterého uznáno bylo složiti. Actum m s. Toho dne položil 22 k gr. Vyzdvihnul [Jan Oplt](/osoba/jan-oplt) a že mu tu jíž nic více nenáleží se vodsvědčil. Doložiti má za grunt 9 kop 38 gr. náneb Brauka k rukám J M P po zběhlých syrotcích náleží.
 
-**Jiný zápis na týž mlejnek [Krisstof Knop](/osoba/krisstof-knop) ze vsi Wolessnice** 
+**Jiný zápis na týž mlejnek [Krisstof Knop](/osoba/krisstof-knop) ze vsi Wolessnice**
 
 Leta [1627](/rok/1627) v sobotu po sv. Michalu archandělu [Jan Oplt](/osoba/jan-oplt) mlynář maje předešle ten mlýn koupený vod zetě svého [Matěje Patočky](/osoba/matej-patocka) za sumu 120 kop gr. Na tu jest jemu vydal bez zápisu 52 kop gr. a dodati mu zůstal 68 kop gr. Že pak týž [Jan Oplt](/osoba/jan-oplt) nedodavší mu vostatní díl sumy [Matěj Patočka](/osoba/matej-patocka) vobrátil se do Pelhřimova a syna svého kterýž nešťastnou náhodou spravuje co zapotřeby bylo při mlejně od kola palečného jest zasmrcen. Kterouž příčinou nemoha toho mlejnku spravovati podle dobrovolné smlouvy prodal jej Krištofovi Knopovi ze vsi Wolešnice se vším příslušenstvím k němu náležejícím se všemi svršky a přidavky.
 
@@ -76,13 +78,15 @@ Totiž žita na jednom korci, Pšenice polovic, Ječmene po dvou čtvrtcích, Po
 
 V novém letě [1628](/rok/1628) 30 kop gr. Ročně platiti za grunt po 5 kopách. A poněvadž týž grunt laciněji [Jan Oplt](/osoba/jan-oplt) kupujícímu Krištofu Knopovi prodal o s [m] 45 kop gr. s tý sumi [Matěj Patočka](/osoba/matej-patocka) jakožto z lásky zeťovský jakž mu vyjíti mělo a on [Jan Oplt](/osoba/jan-oplt) vedle koupě sumi z toho gruntu mlejnku dokládati 68 kop gr. ročně měl sráží, abi on tchán jeho neškodoval 23 kop gr. Tak že tu bylo dobrati [Matěji Patočkovi](/osoba/matej-patocka) ročních peněz 45 kop gr. Více a předně k rukám J M P z tohoto grundu vzíti má po zběhlých syrotcích neb Brauka 9 kop gr. a [Janu Opltovi](/osoba/jan-oplt) mlynářovi prodávajícímu složiti má 22 kop 22 grošu.
 
-**Petr Matuchu Loukovýho** Leta [1628](/rok/1628) v čtvrtek po neděli Reminisceri [Petr Matucha](/osoba/petr-matucha) koupil ten nadepsaný grunt s mlejnem od [Krištofa Knopa](/osoba/krystof-knop) za sumu 77 kop gr. Přidavky tyto: žita vysetýho jeden korec miry vysocké, Ječmene 2 čtverce, Pohanky 2 čtverce, Zděři na hřidele 5, čepy mlejnský 3, pipřice 1, zděř do kamena jedna, voštouchy 3, sochor železný 1, kleště jedny, vidli k peci jedny, vydli hnojný, čtverce dvě, záměra 1, vany přesejpky 3, vošatek 6, cepy mlatný 2, semena lněného 2 čtverce, motyka, mědenec.
+**Petr Matuchu Loukovýho** 
 
-**[Jan Wojáku](/osoba/jan-vojak) z [Starý Wsi](/tema/stara-ves) č. 325 poslední** 
+Leta [1628](/rok/1628) v čtvrtek po neděli Reminisceri [Petr Matucha](/osoba/petr-matucha) koupil ten nadepsaný grunt s mlejnem od [Krištofa Knopa](/osoba/krystof-knop) za sumu 77 kop gr. Přidavky tyto: žita vysetýho jeden korec miry vysocké, Ječmene 2 čtverce, Pohanky 2 čtverce, Zděři na hřidele 5, čepy mlejnský 3, pipřice 1, zděř do kamena jedna, voštouchy 3, sochor železný 1, kleště jedny, vidli k peci jedny, vydli hnojný, čtverce dvě, záměra 1, vany přesejpky 3, vošatek 6, cepy mlatný 2, semena lněného 2 čtverce, motyka, mědenec.
+
+**[Jan Wojáku](/osoba/jan-vojak) z [Starý Wsi](/tema/stara-ves) č. 325 poslední**
 
 Leta [1625](/rok/1625) v sobotu po památce seslání Ducha Svatého [Jiřík Wojáku](/osoba/jiri-vojak) pro velikou svou nemožnost odprodal jest polovici roli od své živnosti [Janovi](/osoba/jan-vojak) bratru svému který v chalupě zůstává za s [m] 55 kop grošu. Zápis u něhož není udána ves.
 
-**Duchek [Václava Rzyndy](/osoba/vaclav-rzynda) 212\.** 
+**Duchek [Václava Rzyndy](/osoba/vaclav-rzynda) 212\.**
 
 Leta [1617](/rok/1617) v sobotu po obrácení sv. Pavla k víře podle dobrovolné smlouvy prodal polovici statečku svého [Duchkovi](/osoba/vaclav-rzynda) synu svému nemoha pro sešlost věku pracovati za s [m] 15 kop gr.
 

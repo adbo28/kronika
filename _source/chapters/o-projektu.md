@@ -1,5 +1,6 @@
 Milí čtenáři,
-na vzniku této webové stránky, kde nacházíte přepis ručně psaných záznamů kroniky Staré Vsi do elektronické podoby, pracoval několik let celý tým lidí.
+na vzniku této webové stránky, kde nacházíte přepis ručně psaných záznamů kroniky Staré Vsi do elektronické podoby, pracoval několik let celý tým lidí. 
+
 Byla to práce časově náročná, ale zároveň krásná – ponořit se do historie obce a uchovat ji pro další generace. Smyslem bylo uchovat historické dědictví obce a umožnit jeho zpřístupnění široké veřejnosti.
 
 ## Podpořte projekt

@@ -1,6 +1,6 @@
 #### V Železnici a v Jičíně
 
-Z dopisu účastníka [války](/tema/valka) [1914](/rok/1914) a okolo nich:
+Z dopisu účastníka [Čeňka Večerníka](/osoba/cenek-vecernik) [války](/tema/valka) [1914](/rok/1914) a okolo nich:
 
 **Dopis 29/4 [1914](/rok/1914):**
 
@@ -70,7 +70,7 @@ K ránu jsme přijeli do Pardubic, kde byla snídaně a tam všude po nádraží
 
 O nás byl zájem, že jsme byli už ti starší a sami jsme si také už staří připadali podle tehdejšího měřítka vojenského věku a kdosi z nás se tomu smál: tohle že má Rakousko vytrhnout a ono došlo na mnohem starší.
 
-Lístek otce Večerníka
+**Lístek otce Večerníka**
 
 *“Česká Třebová. S Bohem moji milí. V pondělí před polednem.”*
 

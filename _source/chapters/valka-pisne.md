@@ -71,18 +71,18 @@ Andulko milá, to není možná, než ty budeš ráno vstávat, já už budu mas
 
 Když ty půjdeš pryč, půjdu já taky, půjdeme spolu mezi vojáky, a vojáky pryč, nerozejdem se víc.
 
-Měsíc svou září bojiště ozařuje, na [bojišti](/tema/boj) všem [padlým ](/tema/smrt)bledé obličeje, 
+Měsíc svou září bojiště ozařuje, na [bojišti](/tema/boj) všem [padlým ](/tema/smrt)bledé obličeje,
 uprostřed [bojiště ](/tema/boj)leží vojín [zmírající](/tema/smrt), po boku jeho věrný kamarád klečící.
 
-Hlava jeho zraněna k zemi se kloní, poslyš drahý příteli, co mé srdce cloní. 
+Hlava jeho zraněna k zemi se kloní, poslyš drahý příteli, co mé srdce cloní.
 Sejmi ten prsten z prstu, než ztuhne tělo mé, a s ním ten list vezmi, ten patří milé mé.
 
-Jestli tě někdy osud tvůj, do Čech zavede, odevzdej mé milence ty věci před drahé. 
+Jestli tě někdy osud tvůj, do Čech zavede, odevzdej mé milence ty věci před drahé.
 Řekni jí, že jsem padl v bytě u Lublína, kde její jméno naposled, šeptala ústa má.
 
-[1914](/rok/1914)
+**[1914](/rok/1914)**
 
-Nastaly nám zlé doby, musíme jíst brambory, brambory a kyselo, 
+Nastaly nám zlé doby, musíme jíst brambory, brambory a kyselo,
 potom má být veselo, chlebíček je maličký, k tomu jen na lístky.
 
 —-
@@ -181,7 +181,7 @@ Tak se sešli čtyři raubířové,
 
 Gott mit uns každý v štít si dal,
 
-Mohamed, Ferdinand a Karel. 
+Mohamed, Ferdinand a Karel.
 
 Vilém, ten se jim do hrstě smál.
 
